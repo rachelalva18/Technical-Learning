@@ -176,6 +176,48 @@ jobs:
 - **DORA metrics:** deployment frequency, lead time for changes, change failure rate, time to restore service
 
 ---
+More detail on each tool category
+
+CI/CD tools run the pipeline.
+
+Jenkins is the oldest and most flexible. It's self-hosted, uses a Jenkinsfile, and has thousands of plugins. It needs more maintenance.
+GitHub Actions / GitLab CI / Bitbucket Pipelines are built into the code platform, so config lives next to your code and setup is easier.
+CircleCI is a hosted CI service known for speed.
+Azure DevOps is Microsoft's all-in-one suite (repos, pipelines, boards).
+
+Containers package an app so it runs the same everywhere.
+
+Docker packages your app and its dependencies into an image.
+Kubernetes runs and scales many containers in production, restarting them if they crash.
+
+Infrastructure as Code means servers and cloud setup are defined in files rather than clicked by hand.
+
+Terraform creates cloud resources (servers, databases, networks).
+Ansible configures machines and installs software.
+CloudFormation is the AWS-specific equivalent of Terraform.
+
+Testing tools check that the code works.
+
+JUnit (Java) and pytest (Python) are for unit tests.
+Jest is for JavaScript.
+Selenium and Cypress drive a real browser to test the UI end to end. Cypress is newer and easier to use.
+
+Code quality and security tools find problems automatically.
+
+SonarQube flags bugs, code smells and duplication, and can block a merge if quality is too low.
+Snyk and Dependabot find vulnerable libraries; Dependabot even opens PRs to upgrade them.
+
+Monitoring tells you what's happening after release.
+
+Prometheus collects metrics and Grafana shows them as dashboards.
+Datadog is an all-in-one paid monitoring platform.
+Sentry captures application errors with stack traces.
+
+Work tracking tools manage the tickets.
+
+Jira is the industry standard, with sprints, backlogs, boards and reports. It's powerful but heavy.
+Trello is simple card boards, good for small teams.
+Azure Boards is Microsoft's tracker, part of Azure DevOps.
 
 ## 13. One-Paragraph Summary
 
