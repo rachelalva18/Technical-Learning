@@ -1,4 +1,4 @@
-# Agile Pipelines: Study Notes
+# Agile Pipelines: 
 
 ## 1. Quick Definition
 
