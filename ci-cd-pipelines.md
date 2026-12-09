@@ -1,4 +1,4 @@
-# CI/CD Pipelines: Study Notes
+# CI/CD Pipelines: 
 
 ## 1. What Is CI/CD?
 
