@@ -1,4 +1,4 @@
-# Traditional Machine Learning: Study Notes
+# Traditional Machine Learning: 
 
 ## 1. What Is Traditional ML?
 
